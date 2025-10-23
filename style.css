@@ -1,0 +1,27 @@
+.data{
+    margin-top: 2em;
+    background-color: white;
+    display: grid;
+    grid-template-columns: repeat(5, 18em);
+    gap: 1.5em;
+    padding: 2em 5em;
+
+}
+
+.flag-img {
+    object-fit: cover;
+    height: 8em;
+    width: 90%;
+    border-radius: 1rem;
+}
+
+.box {
+    padding: 1rem;
+    line-height: 2em; 
+    overflow-wrap: break-word; 
+    letter-spacing: 0.1rem;
+    border-radius: 1em;
+    background-color: rgba(217, 228, 228, 0.75);
+}
+
+
